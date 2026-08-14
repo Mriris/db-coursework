@@ -1,0 +1,15 @@
+# Java 构建产物
+*.class
+out/
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 系统与临时文件
+Thumbs.db
+Desktop.ini
+*.kdtmp
+~$*
